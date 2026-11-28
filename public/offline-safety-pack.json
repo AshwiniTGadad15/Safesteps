@@ -1,0 +1,99 @@
+{
+  "platform": "SafeSteps",
+  "tagline": "Every Step Safer. Every Journey Smarter.",
+  "cachedPurpose": "Essential offline safety guides and verified Indian emergency contact numbers",
+  "version": "1.0.0",
+  "emergencyNumbersIndia": [
+    {
+      "number": "112",
+      "name": "National Emergency Response Support System (ERSS)",
+      "scope": "Pan-India Unified Emergency (Police, Fire, Ambulance)",
+      "availabilityNote": "Recommended primary emergency number nationwide (24/7)."
+    },
+    {
+      "number": "100",
+      "name": "Police Emergency",
+      "scope": "Law Enforcement (Legacy)",
+      "availabilityNote": "Legacy number; regional routing may vary. 112 connects to police nationwide."
+    },
+    {
+      "number": "108",
+      "name": "Emergency Ambulance Service",
+      "scope": "Medical & Trauma Response",
+      "availabilityNote": "Availability varies by state. 112 can also dispatch emergency medical help."
+    },
+    {
+      "number": "1091",
+      "name": "Women Helpline",
+      "scope": "Women's Safety Assistance",
+      "availabilityNote": "Availability varies by region/state. 112 operates 24/7 nationwide."
+    },
+    {
+      "number": "1098",
+      "name": "Child Helpline (Childline India)",
+      "scope": "Child Protection & Rescue",
+      "availabilityNote": "Operational nationwide; integrated with 112 in many districts."
+    }
+  ],
+  "essentialGuides": [
+    {
+      "slug": "street-safety",
+      "title": "Street Safety",
+      "keySteps": [
+        "Use signalised zebra crossings and make eye contact with drivers before crossing.",
+        "Walk facing oncoming traffic when footpaths are absent or obstructed.",
+        "Prefer well-lit arterial roads with open shops over dark shortcuts.",
+        "Keep bags zippered in front and identify clear exits in crowded markets."
+      ]
+    },
+    {
+      "slug": "public-transport-safety",
+      "title": "Public Transport Safety",
+      "keySteps": [
+        "Stand behind yellow tactile safety lines and wait in lit, staffed station areas.",
+        "Verify vehicle registration plates and official driver credentials before boarding hired cabs.",
+        "Share live trip details and expected arrival time with a trusted contact.",
+        "Alert drivers, conductors, or transit staff immediately if uncomfortable; alight at the next busy staffed stop."
+      ]
+    },
+    {
+      "slug": "night-time-safety",
+      "title": "Night-time Safety",
+      "keySteps": [
+        "Check last bus/metro times and illuminated main-road routes before leaving.",
+        "Wait for rides inside brightly lit, staffed lobbies or concourses.",
+        "Keep phone charged above 50% with native SOS shortcuts enabled.",
+        "Share departure time, transport mode, and arrival confirmation with a trusted contact."
+      ]
+    },
+    {
+      "slug": "womens-safety",
+      "title": "Women's Safety",
+      "keySteps": [
+        "Trust early discomfort and move toward staffed shops, transit help desks, or groups.",
+        "Save 112 and 1091 plus two ICE contacts on your phone lock screen.",
+        "Move to a safe staffed location first before noting landmarks or calling authorities."
+      ]
+    },
+    {
+      "slug": "child-safety",
+      "title": "Child Safety",
+      "keySteps": [
+        "Agree on a visible meeting point before entering crowded public venues.",
+        "Teach the Check First rule before accepting items or going anywhere with anyone.",
+        "If separated, stay inside the venue and ask uniformed staff or official help desks for help.",
+        "Practise memorizing parent phone numbers along with 1098 and 112."
+      ]
+    },
+    {
+      "slug": "senior-citizen-safety",
+      "title": "Senior Citizen Safety",
+      "keySteps": [
+        "Use level footpaths, non-slip footwear, and fresh green crossing signals.",
+        "Use priority transit seating, station lifts, and wait for full stops before standing.",
+        "Carry a wallet ICE card with family contacts, blood group, allergies, and medications.",
+        "Decline unsolicited assistance at ATMs or kiosks; speak only with official staff."
+      ]
+    }
+  ]
+}

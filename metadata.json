@@ -1,0 +1,6 @@
+{
+  "name": "SafeSteps",
+  "description": "Every Step Safer. Every Journey Smarter. Public space safety information, interactive safety map, emergency help resources, safety guides, and community reporting platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
