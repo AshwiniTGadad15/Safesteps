@@ -1,5 +1,7 @@
 # 🛡️ SafeSteps — Every Step Safer. Every Journey Smarter.
 
+
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=4F8CFF&center=true&vCenter=true&width=750&lines=Welcome+to+SafeSteps+%F0%9F%91%8B;Explore+Public+Space+Safety+%F0%9F%9B%A1%EF%B8%8F;Stay+Aware.+Stay+Prepared.+Stay+Safe.;Building+Safer+Communities+Together+%F0%9F%8C%8D" alt="Typing SVG" />
 </p>
